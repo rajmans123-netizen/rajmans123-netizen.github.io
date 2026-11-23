@@ -1,5 +1,6 @@
 {
- "_how": "One entry per app. Add a new app at the top of its section, set new=true on the latest one (and false on the previous), then run: python3 build.py",
+ "_how": "One entry per app. Add a new app at the top of its section, set new=true on the latest one (and false on the previous), then run: python3 build.py To show a collab email in the footer, set \"contact\" to it.",
+ "contact": "",
  "top": [
   "form-filler",
   "veg-check",

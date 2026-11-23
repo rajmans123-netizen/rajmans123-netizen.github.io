@@ -20,6 +20,8 @@ def tile(a):
 
 secs = '\n'.join(f'<section class="sec"><h2>{e(s["title"])}</h2>\n' + '\n'.join(card(a) for a in s['apps']) + '\n</section>' for s in D['sections'])
 tiles = '\n'.join(tile(BY[i]) for i in D['top'])
+CONTACT = (D.get('contact') or '').strip()
+collab = f'<p class="collab">For brand collabs: <a href="mailto:{e(CONTACT)}">{e(CONTACT)}</a></p>' if CONTACT else ''
 
 page = f'''<!doctype html>
 <html lang="en">
@@ -78,6 +80,8 @@ footer {{ margin-top: 30px; text-align: center; color: var(--sub); font-size: 14
 footer .how {{ background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 16px 18px; text-align: left; color: var(--ink); }}
 footer .how b {{ display: block; margin-bottom: 4px; }}
 footer .by {{ margin-top: 18px; }}
+footer .collab {{ margin-top: 16px; font-weight: 700; color: var(--ink); }}
+footer .collab a {{ color: var(--acc); }}
 footer a {{ color: inherit; }}
 .toast {{ position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); opacity: 0; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 12px; font-size: 14px; font-weight: 600; transition: .2s; pointer-events: none; }}
 .toast.on {{ opacity: 1; transform: translate(-50%, 0); }}
@@ -110,7 +114,7 @@ footer a {{ color: inherit; }}
 
 <footer>
   <div class="how"><b>Saw an app in a reel?</b>Comment the keyword from the reel and I'll DM you the link, or just find it here.</div>
-  <p class="by">Made by Raj Shah in Pune · built with Claude<br>Everything runs on your phone or laptop.</p>
+  {collab}<p class="by">Made by Raj Shah in Pune · built with Claude<br>Everything runs on your phone or laptop.</p>
 </footer>
 </div>
 <div class="toast" id="toast">Link copied</div>
