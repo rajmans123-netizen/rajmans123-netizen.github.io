@@ -1,50 +1,185 @@
 {
-  "_how": "One entry per app. Add a new app at the top of its section, set new=true on the latest one (and false on the previous), then run: python3 build.py",
-  "top": ["form-filler", "veg-check", "exact-kb"],
-  "sections": [
-    {"title": "Everyday tools", "apps": [
-      {"id": "fee-check", "name": "Fee Check", "new": true, "url": "https://rajmans123-netizen.github.io/fee-check/", "icon": "https://rajmans123-netizen.github.io/fee-check/icon.svg",
-       "desc": "Screenshot a Zomato or Swiggy bill. See food vs fees vs taxes, and if Gold or One is worth it.", "tags": "zomato swiggy food delivery bill fees gold one membership"},
-      {"id": "veg-check", "name": "Veg Check", "url": "https://rajmans123-netizen.github.io/veg-check/", "icon": "https://rajmans123-netizen.github.io/veg-check/icon.svg",
-       "desc": "Snap the ingredients on any food pack. Find out if it's really veg, eggless, Jain or vegan.", "tags": "veg vegetarian vegan jain egg gelatin ingredients label food scan"},
-      {"id": "form-filler", "name": "Form Filler", "url": "https://rajmans123-netizen.github.io/form-filler/", "icon": "https://rajmans123-netizen.github.io/form-filler/icon.svg",
-       "desc": "Fill any PDF form on your phone: letter boxes, ticks, date, signature and photo. No printer.", "tags": "pdf form fill sign signature print scan government application"},
-      {"id": "exact-kb", "name": "Exact KB", "url": "https://rajmans123-netizen.github.io/exact-kb/", "icon": "https://rajmans123-netizen.github.io/exact-kb/icon.svg",
-       "desc": "Shrink a photo, signature or PDF to the exact KB a form asks for.", "tags": "kb compress resize photo signature pdf size upload form exam"},
-      {"id": "resume-passport", "name": "Resume Passport", "url": "https://rajmans123-netizen.github.io/resume-passport/", "icon": "https://rajmans123-netizen.github.io/resume-passport/icon.svg",
-       "desc": "Free resume maker with the right format for 10 countries. Real-text PDF.", "tags": "resume cv job abroad pdf format country"},
-      {"id": "bill-split", "name": "Bill Split", "url": "https://rajmans123-netizen.github.io/bill-split/", "icon": "https://rajmans123-netizen.github.io/bill-split/icon.svg",
-       "desc": "Scan a restaurant bill, tap who had what, and send everyone a UPI link.", "tags": "split bill restaurant friends upi pay share"},
-      {"id": "scam-check", "name": "Scam Check", "url": "https://rajmans123-netizen.github.io/scam-check/", "icon": "https://rajmans123-netizen.github.io/scam-check/icon.svg",
-       "desc": "Paste an SMS or WhatsApp message and see its scam red flags.", "tags": "scam fraud sms whatsapp message otp safety"},
-      {"id": "footfall", "name": "Footfall", "url": "https://rajmans123-netizen.github.io/footfall/", "icon": "https://rajmans123-netizen.github.io/footfall/icon.svg",
-       "desc": "Count customers walking in and out of your shop with your phone camera.", "tags": "shop store customers count cctv business people counter"}
-    ]},
-    {"title": "Fun with AI", "apps": [
-      {"id": "awaaz", "name": "Awaaz", "url": "https://rajmans123-netizen.github.io/awaaz/", "icon": "https://rajmans123-netizen.github.io/awaaz/icon.svg",
-       "desc": "Free AI voiceover in English, Hindi and Hinglish. Runs on your device.", "tags": "voice voiceover text to speech tts hindi hinglish ai"},
-      {"id": "chat-wrapped", "name": "Chat Wrapped", "url": "https://rajmans123-netizen.github.io/chat-wrapped/", "icon": "https://rajmans123-netizen.github.io/chat-wrapped/icon.svg",
-       "desc": "Spotify Wrapped, but for your WhatsApp chats.", "tags": "whatsapp chat wrapped stats friends"},
-      {"id": "song-finder", "name": "Song Finder", "url": "https://rajmans123-netizen.github.io/song-finder/", "icon": "icons/song-finder.svg",
-       "desc": "A Shazam-style song finder for English and Hindi songs, built from scratch.", "tags": "shazam song music find hindi bollywood"},
-      {"id": "pulse-check", "name": "Pulse Check", "url": "https://rajmans123-netizen.github.io/pulse-check/", "icon": "icons/pulse-check.svg",
-       "desc": "Check your pulse with your phone camera. For fun, not a medical device.", "tags": "heart rate pulse camera health"},
-      {"id": "air-draw", "name": "Air Draw", "url": "https://rajmans123-netizen.github.io/air-draw/", "icon": "https://rajmans123-netizen.github.io/air-draw/icon.svg",
-       "desc": "Draw in the air with your finger, using just your camera.", "tags": "draw camera hand finger fun"}
-    ]},
-    {"title": "For your Mac", "apps": [
-      {"id": "bolo", "name": "Bolo", "mac": true, "url": "https://github.com/rajmans123-netizen/bolo/releases/latest", "icon": "icons/bolo.svg",
-       "desc": "Hold fn and speak English, Hindi or Hinglish. It types anywhere on your Mac. Offline.", "tags": "mac dictation voice typing speech hindi hinglish wispr"},
-      {"id": "morph", "name": "Morph", "mac": true, "url": "https://github.com/rajmans123-netizen/morph/releases/latest", "icon": "icons/morph.svg",
-       "desc": "Hold Shift while dragging any file for a ring of quick actions.", "tags": "mac files drag convert compress shortcuts"}
-    ]},
-    {"title": "Maps and F1", "apps": [
-      {"id": "india-metro-map", "name": "India's Metros", "url": "https://rajmans123-netizen.github.io/india-metro-map/", "icon": "icons/metro-map.svg",
-       "desc": "A 3D map of how many people ride every metro in India.", "tags": "metro map india ridership delhi mumbai bengaluru"},
-      {"id": "india-local-trains", "name": "India's Local Trains", "url": "https://rajmans123-netizen.github.io/india-local-trains/", "icon": "icons/local-trains.svg",
-       "desc": "India's suburban trains by passengers a day, with Mumbai's local lines.", "tags": "local train mumbai kolkata chennai suburban railway"},
-      {"id": "pitwall", "name": "Pit Wall", "url": "https://rajmans123-netizen.github.io/pitwall/", "icon": "https://rajmans123-netizen.github.io/pitwall/icon.svg",
-       "desc": "F1 race replay in your browser, with every car on the track map.", "tags": "f1 formula 1 race replay timing"}
-    ]}
-  ]
+ "_how": "One entry per app. Add a new app at the top of its section, set new=true on the latest one (and false on the previous), then run: python3 build.py",
+ "top": [
+  "form-filler",
+  "veg-check",
+  "exact-kb"
+ ],
+ "sections": [
+  {
+   "title": "Everyday tools",
+   "apps": [
+    {
+     "id": "fly-check",
+     "name": "Fly Check",
+     "new": true,
+     "url": "https://rajmans123-netizen.github.io/fly-check/",
+     "icon": "https://rajmans123-netizen.github.io/fly-check/icon.svg",
+     "desc": "Scan your power bank, ghee or perfume and see if it goes in your cabin bag, check-in, or neither.",
+     "tags": "flight airport travel power bank luggage baggage cabin check-in ghee liquid"
+    },
+    {
+     "id": "fee-check",
+     "name": "Fee Check",
+     "url": "https://rajmans123-netizen.github.io/fee-check/",
+     "icon": "https://rajmans123-netizen.github.io/fee-check/icon.svg",
+     "desc": "Screenshot a Zomato or Swiggy bill. See food vs fees vs taxes, and if Gold or One is worth it.",
+     "tags": "zomato swiggy food delivery bill fees gold one membership"
+    },
+    {
+     "id": "veg-check",
+     "name": "Veg Check",
+     "url": "https://rajmans123-netizen.github.io/veg-check/",
+     "icon": "https://rajmans123-netizen.github.io/veg-check/icon.svg",
+     "desc": "Snap the ingredients on any food pack. Find out if it's really veg, eggless, Jain or vegan.",
+     "tags": "veg vegetarian vegan jain egg gelatin ingredients label food scan"
+    },
+    {
+     "id": "form-filler",
+     "name": "Form Filler",
+     "url": "https://rajmans123-netizen.github.io/form-filler/",
+     "icon": "https://rajmans123-netizen.github.io/form-filler/icon.svg",
+     "desc": "Fill any PDF form on your phone: letter boxes, ticks, date, signature and photo. No printer.",
+     "tags": "pdf form fill sign signature print scan government application"
+    },
+    {
+     "id": "exact-kb",
+     "name": "Exact KB",
+     "url": "https://rajmans123-netizen.github.io/exact-kb/",
+     "icon": "https://rajmans123-netizen.github.io/exact-kb/icon.svg",
+     "desc": "Shrink a photo, signature or PDF to the exact KB a form asks for.",
+     "tags": "kb compress resize photo signature pdf size upload form exam"
+    },
+    {
+     "id": "resume-passport",
+     "name": "Resume Passport",
+     "url": "https://rajmans123-netizen.github.io/resume-passport/",
+     "icon": "https://rajmans123-netizen.github.io/resume-passport/icon.svg",
+     "desc": "Free resume maker with the right format for 10 countries. Real-text PDF.",
+     "tags": "resume cv job abroad pdf format country"
+    },
+    {
+     "id": "bill-split",
+     "name": "Bill Split",
+     "url": "https://rajmans123-netizen.github.io/bill-split/",
+     "icon": "https://rajmans123-netizen.github.io/bill-split/icon.svg",
+     "desc": "Scan a restaurant bill, tap who had what, and send everyone a UPI link.",
+     "tags": "split bill restaurant friends upi pay share"
+    },
+    {
+     "id": "scam-check",
+     "name": "Scam Check",
+     "url": "https://rajmans123-netizen.github.io/scam-check/",
+     "icon": "https://rajmans123-netizen.github.io/scam-check/icon.svg",
+     "desc": "Paste an SMS or WhatsApp message and see its scam red flags.",
+     "tags": "scam fraud sms whatsapp message otp safety"
+    },
+    {
+     "id": "footfall",
+     "name": "Footfall",
+     "url": "https://rajmans123-netizen.github.io/footfall/",
+     "icon": "https://rajmans123-netizen.github.io/footfall/icon.svg",
+     "desc": "Count customers walking in and out of your shop with your phone camera.",
+     "tags": "shop store customers count cctv business people counter"
+    }
+   ]
+  },
+  {
+   "title": "Fun with AI",
+   "apps": [
+    {
+     "id": "awaaz",
+     "name": "Awaaz",
+     "url": "https://rajmans123-netizen.github.io/awaaz/",
+     "icon": "https://rajmans123-netizen.github.io/awaaz/icon.svg",
+     "desc": "Free AI voiceover in English, Hindi and Hinglish. Runs on your device.",
+     "tags": "voice voiceover text to speech tts hindi hinglish ai"
+    },
+    {
+     "id": "chat-wrapped",
+     "name": "Chat Wrapped",
+     "url": "https://rajmans123-netizen.github.io/chat-wrapped/",
+     "icon": "https://rajmans123-netizen.github.io/chat-wrapped/icon.svg",
+     "desc": "Spotify Wrapped, but for your WhatsApp chats.",
+     "tags": "whatsapp chat wrapped stats friends"
+    },
+    {
+     "id": "song-finder",
+     "name": "Song Finder",
+     "url": "https://rajmans123-netizen.github.io/song-finder/",
+     "icon": "icons/song-finder.svg",
+     "desc": "A Shazam-style song finder for English and Hindi songs, built from scratch.",
+     "tags": "shazam song music find hindi bollywood"
+    },
+    {
+     "id": "pulse-check",
+     "name": "Pulse Check",
+     "url": "https://rajmans123-netizen.github.io/pulse-check/",
+     "icon": "icons/pulse-check.svg",
+     "desc": "Check your pulse with your phone camera. For fun, not a medical device.",
+     "tags": "heart rate pulse camera health"
+    },
+    {
+     "id": "air-draw",
+     "name": "Air Draw",
+     "url": "https://rajmans123-netizen.github.io/air-draw/",
+     "icon": "https://rajmans123-netizen.github.io/air-draw/icon.svg",
+     "desc": "Draw in the air with your finger, using just your camera.",
+     "tags": "draw camera hand finger fun"
+    }
+   ]
+  },
+  {
+   "title": "For your Mac",
+   "apps": [
+    {
+     "id": "bolo",
+     "name": "Bolo",
+     "mac": true,
+     "url": "https://github.com/rajmans123-netizen/bolo/releases/latest",
+     "icon": "icons/bolo.svg",
+     "desc": "Hold fn and speak English, Hindi or Hinglish. It types anywhere on your Mac. Offline.",
+     "tags": "mac dictation voice typing speech hindi hinglish wispr"
+    },
+    {
+     "id": "morph",
+     "name": "Morph",
+     "mac": true,
+     "url": "https://github.com/rajmans123-netizen/morph/releases/latest",
+     "icon": "icons/morph.svg",
+     "desc": "Hold Shift while dragging any file for a ring of quick actions.",
+     "tags": "mac files drag convert compress shortcuts"
+    }
+   ]
+  },
+  {
+   "title": "Maps and F1",
+   "apps": [
+    {
+     "id": "india-metro-map",
+     "name": "India's Metros",
+     "url": "https://rajmans123-netizen.github.io/india-metro-map/",
+     "icon": "icons/metro-map.svg",
+     "desc": "A 3D map of how many people ride every metro in India.",
+     "tags": "metro map india ridership delhi mumbai bengaluru"
+    },
+    {
+     "id": "india-local-trains",
+     "name": "India's Local Trains",
+     "url": "https://rajmans123-netizen.github.io/india-local-trains/",
+     "icon": "icons/local-trains.svg",
+     "desc": "India's suburban trains by passengers a day, with Mumbai's local lines.",
+     "tags": "local train mumbai kolkata chennai suburban railway"
+    },
+    {
+     "id": "pitwall",
+     "name": "Pit Wall",
+     "url": "https://rajmans123-netizen.github.io/pitwall/",
+     "icon": "https://rajmans123-netizen.github.io/pitwall/icon.svg",
+     "desc": "F1 race replay in your browser, with every car on the track map.",
+     "tags": "f1 formula 1 race replay timing"
+    }
+   ]
+  }
+ ]
 }
