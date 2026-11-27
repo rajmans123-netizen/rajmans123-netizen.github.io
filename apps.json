@@ -11,9 +11,17 @@
    "title": "Everyday tools",
    "apps": [
     {
+     "id": "job-finder",
+     "name": "Job Finder",
+     "new": true,
+     "url": "https://rajmans123-netizen.github.io/job-finder/",
+     "icon": "https://rajmans123-netizen.github.io/job-finder/icon.svg",
+     "desc": "Give it your CV. Get job searches already done on Naukri, LinkedIn, Indeed, Google and foundit.",
+     "tags": "job jobs cv resume naukri linkedin indeed foundit search hiring fresher experience"
+    },
+    {
      "id": "fly-check",
      "name": "Fly Check",
-     "new": true,
      "url": "https://rajmans123-netizen.github.io/fly-check/",
      "icon": "https://rajmans123-netizen.github.io/fly-check/icon.svg",
      "desc": "Scan your power bank, ghee or perfume and see if it goes in your cabin bag, check-in, or neither.",
