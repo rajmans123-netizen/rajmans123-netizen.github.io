@@ -11,9 +11,17 @@
    "title": "Everyday tools",
    "apps": [
     {
+     "id": "medicine-check",
+     "name": "Medicine Check",
+     "new": true,
+     "url": "https://rajmans123-netizen.github.io/medicine-check/",
+     "icon": "https://rajmans123-netizen.github.io/medicine-check/icon.svg",
+     "desc": "Scan any medicine strip. See what it's for, before or after food, and if it's expired.",
+     "tags": "medicine tablet strip pills expiry expired dawai paracetamol dolo uses before after food medicine box"
+    },
+    {
      "id": "job-finder",
      "name": "Job Finder",
-     "new": true,
      "url": "https://rajmans123-netizen.github.io/job-finder/",
      "icon": "https://rajmans123-netizen.github.io/job-finder/icon.svg",
      "desc": "Give it your CV. Get job searches already done on Naukri, LinkedIn, Indeed, Google and foundit.",
