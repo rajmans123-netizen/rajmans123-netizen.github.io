@@ -13,7 +13,7 @@
     {
      "id": "seat-check",
      "name": "Seat Check",
-     "new": true,
+     "new": false,
      "url": "https://rajmans123-netizen.github.io/seat-check/",
      "icon": "https://rajmans123-netizen.github.io/seat-check/icon.svg",
      "desc": "Screenshot a cinema seat map. See the best seats for picture and sound, and the view from any seat.",
@@ -112,6 +112,15 @@
   {
    "title": "Fun with AI",
    "apps": [
+    {
+     "id": "drone-show",
+     "name": "Drone Show",
+     "new": true,
+     "url": "https://rajmans123-netizen.github.io/drone-show/",
+     "icon": "https://rajmans123-netizen.github.io/drone-show/icon.svg",
+     "desc": "Put any face and name in the sky. A drone light show made from a photo, with fireworks.",
+     "tags": "drone drones show light show face photo portrait name sky fireworks gift birthday anniversary girlfriend boyfriend wish surprise"
+    },
     {
      "id": "awaaz",
      "name": "Awaaz",
